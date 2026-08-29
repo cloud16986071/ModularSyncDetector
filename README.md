@@ -1,7 +1,7 @@
 # ModularSyncDetector
 ModularSyncDetector
 Code and simulation artifacts accompanying the paper:
-> R. Valeris and G. Matheus, "Algebraic Structure of Temporality in 5G NR: A
+>  "Algebraic Structure of Temporality in 5G NR: A
 > Modular Arithmetic Framework for Numerology Analysis," submitted to the
 > *Journal of Telecommunications and Information Technology (JTIT)*, 2026.
 This repository contains the two implementations described in the paper:
